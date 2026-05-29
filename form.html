@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+      }
+      form {
+        background-color: rgb(143, 226, 237);
+        height: 100vh;
+      }
+      p {
+        padding-left: 80%;
+        padding-top: 30px;
+        font-size: 24px;
+        color: antiquewhite;
+      }
+      h1 {
+        display: flex;
+        justify-content: center;
+        font-size: 50px;
+        margin-top: 10px;
+        align-items: center;
+        color: rgb(254, 250, 254);
+      }
+      h3 {
+        display: flex;
+        margin-top: 10px;
+        justify-content: center;
+        align-items: center;
+        font-size: 29px;
+        padding-top: 13px;
+        color: #f5f4ed;
+        border-bottom: dashed #fff;
+      }
+      .first {
+        color: rgb(24, 74, 253);
+        margin-top: 30px;
+        display: flex;
+        padding-left: 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        font-size: 27px;
+      }
+      .first input {
+        border-bottom: 1px solid #fff;
+        background-color: transparent;
+        height: 29px;
+        width: 15%;
+        outline: none;
+        border-top: none;
+        color: aqua;
+        border-left: none;
+        font-size: 25px;
+        border-right: none;
+      }
+
+      .third {
+        display: flex;
+        padding-left: 37px;
+        padding-top: 30px;
+        justify-content: center;
+        align-items: center;
+        border-bottom: dashed #fff;
+        gap: 70px;
+        background-color: transparent;
+        border-top: none;
+        color: rgb(27, 112, 250);
+        border-left: none;
+        font-size: 29px;
+        border-right: none;
+      }
+      .third input {
+        border-bottom: 1px solid #fff;
+        background-color: transparent;
+        height: 29px;
+        width: 15%;
+        outline: none;
+        border-top: none;
+        color: aqua;
+        border-left: none;
+        font-size: 25px;
+        border-right: none;
+      }
+      .dateofbirth {
+        font-size: 25px;
+        padding-top: 34px;
+        padding-left: 40px;
+        color: #1f10ed;
+      }
+      .dateofbirth input {
+        font-size: 23px;
+        height: 29px;
+        width: 13%;
+        border: none;
+        color: #1f10ed;
+        outline: none;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <p>Form Fees : 50</p>
+
+      <h1>Sanskar Technology Institute</h1>
+
+      <h3>Addmission Form</h3>
+
+      <div class="first">
+        <label>Enter your name :</label>
+        <input type="text" /><br />
+        <label>Enter your father name :</label>
+        <input type="text" /><br />
+        <label>Enter your mother name :</label>
+        <input type="text" /><br />
+      </div>
+      <div class="dateofbirth">
+        <label>Enter your date of birth :</label>
+        <input type="date" />
+        <label>Gender :</label>
+        <label>male</label>
+        <input type="radio" />
+        <label>female</label>
+        <input type="radio" /><br />
+      </div>
+
+      <div class="third">
+        <label>Contact number :</label>
+        <input type="number" /><br />
+        <label>Enter your G-mail :</label>
+        <input type="gmail" /><br />
+      </div>
+      <table border="1">
+        <tr>
+          <th>Highschool marks :</th>
+          <th>Intermediate marks :</th>
+          <th>Bachlor Degree :</th>
+        </tr>
+        <tr>
+          <td>
+            <input type="text" />
+          </td>
+          <td>
+            <input type="text" />
+          </td>
+          <td>
+            <input type="text" />
+          </td>
+        </tr>
+      </table>
+      <label>--Enter your 10th persentage--</label>
+      <input type="number" /><br />
+      <label>--Enter your 12th persentage--</label>
+      <input type="number" /><br />
+      <label>Permanent Address--</label>
+      <textarea></textarea><br />
+    </form>
+  </body>
+</html>

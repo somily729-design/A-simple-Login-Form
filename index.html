@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="page"></div>
+
+    <script>
+      const page = document.getElementById("page");
+      for (let i = 65; i <= 90; i++) {
+        const button = document.createElement("button");
+        button.innerHTML = String.fromCharCode(i);
+        page.appendChild(button);
+      }
+    </script>
+  </body>
+</html>
